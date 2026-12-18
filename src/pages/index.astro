@@ -84,25 +84,7 @@ const bloquesAnteriores = enBloques(regularPosts);
 // reciente a más antigua por `fecha` y se acumulan en un carrusel (una pieza
 // por bloque). Para publicar una nueva basta con empujarla a este array.
 const piezasInteractivas = [
-    {
-        slug: 'un-clavo',
-        id: 'visor/un-clavo',
-        titulo: 'Un clavo... s.o.c. · visor 3D',
-        imagen: '/images/Un-clavo-soc.webp',
-        autor: 'Rafael Dimitri Guzmán Camacho',
-        autorSlug: 'rafael-dimitri-guzman-camacho',
-        autorImagen: '/images/dimitri_guzman.webp',
-        fecha: '2026-11-07',
-        meta: 'Realidad aumentada · 5,08 MB',
-        resumen:
-            'Escultura del artículo <a href="/un-clavo-soc-ficcion-plastica/">“Un clavo... s.o.c - Ficción plástica”</a> obra del año 1995, en tres dimensiones. Gírala, acércala y —si tu móvil lo permite— colócala a escala real en tu espacio.',
-        cta: { href: '/visor/un-clavo/', texto: 'Abrir el visor →' },
-        search: 'un clavo visor 3d escultura realidad aumentada rafael dimitri guzman camacho arte',
-        category: 'visor 3d|arte',
-        // El artículo que le da bio y avatar a la pieza (misma fuente que el
-        // resto de la portada, para que no haya dos versiones de la ficha).
-        postRelacionado: 'un-clavo-soc-ficcion-plastica',
-    },
+
 ].sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha));
 
 const bloquesPiezas = enBloques(piezasInteractivas, 1);
